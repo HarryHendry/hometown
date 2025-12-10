@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+  --background: #E0FBFC;   /* soft aqua, airy and coastal */
+  --primary-text: #1D3557; /* deep navy for strong readability */
+  --accent: #98C1D9;       /* light blue accent, calm and friendly */
+  --buttons: #EE6C4D;      /* warm coral for CTAs, stands out */
+  --secondary: #FFD166;    /* sandy yellow, evokes beaches and sunshine */
+}
+
+
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url(/aberdeen-harbour.jpg);
+    background-size: cover;
+    background-position: center;
+    color: var(--background);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+}
+.hero h3 {
+    color: var(--accent);
+}
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--background);
+    color: var(--primary-text);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.activities {
+    display: grid;
+    margin: 3rem auto;
+    grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+    max-width: 1200px;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.activities-card {
+   
+    text-align: center;
+    max-width: 250px;
+   
+   height: 100%;
+}
+
+.activities-card img {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.guide {
+    background-color: var(--accent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.guide-container {
+    height: 350px;
+    width: 550px;
+    background-color: var(--secondary);
+    display: flex;
+    padding: 1rem;
+}
+
+.guide-text {
+    padding: 1rem;
+    text-align: center;
+}
+
+.guide-text h4 {
+    margin-bottom: 1rem;
+}
+
+.guide-text p {
+    margin-bottom: 1rem;
+}
+
+.guide-container img {
+    height: 100%;
+    max-width: 250px;
+}
